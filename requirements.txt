@@ -1,0 +1,43 @@
+# Core LangChain ecosystem
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# Gemini
+langchain-google-genai>=2.0.0
+google-generativeai>=0.8.0
+
+# Tavily Search Tool
+tavily-python>=0.7.0
+
+# Web Scraping
+beautifulsoup4>=4.13.0
+requests>=2.32.0
+lxml>=6.0.0
+
+# Environment Variables
+python-dotenv>=1.1.0
+
+# Async Support
+aiohttp>=3.12.0
+
+# Data Handling
+pandas>=2.3.0
+
+# Token Utilities
+tiktoken>=0.9.0
+
+# Logging / Debugging
+rich>=14.0.0
+
+# Retry Handling
+tenacity>=9.0.0
+
+# Fast JSON
+orjson>=3.10.0
+
+# Validation & Typing
+pydantic>=2.11.0
+
+# HTML Parsing
+html5lib>=1.1
